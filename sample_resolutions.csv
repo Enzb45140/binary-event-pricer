@@ -1,0 +1,21 @@
+market_p,model_p,outcome,date,question
+0.18,0.25,0,2024-01-15,Will Fed cut rates in Jan 2024?
+0.62,0.70,1,2024-03-20,Will Fed cut rates in Mar 2024?
+0.45,0.38,0,2024-05-01,Will Fed cut rates in May 2024?
+0.72,0.80,1,2024-07-31,Will Fed cut rates in Jul 2024?
+0.68,0.78,1,2024-09-18,Will Fed cut rates in Sep 2024?
+0.30,0.22,0,2024-11-07,Will Fed cut rates in Nov 2024?
+0.55,0.65,1,2024-12-18,Will Fed cut rates in Dec 2024?
+0.20,0.12,0,2025-01-29,Will Fed cut rates in Jan 2025?
+0.15,0.10,0,2025-03-19,Will Fed cut rates in Mar 2025?
+0.25,0.32,0,2025-05-07,Will Fed cut rates in May 2025?
+0.40,0.50,1,2025-06-18,Will Fed cut rates in Jun 2025?
+0.35,0.45,0,2025-07-30,Will Fed cut rates in Jul 2025?
+0.60,0.52,1,2025-09-17,Will Fed cut rates in Sep 2025?
+0.22,0.30,0,2024-02-01,Will Bitcoin exceed 50k by Feb 2024?
+0.55,0.65,1,2024-03-01,Will Bitcoin exceed 60k by Mar 2024?
+0.70,0.60,1,2024-04-01,Will Bitcoin exceed 65k by Apr 2024?
+0.45,0.55,0,2024-06-01,Will Bitcoin exceed 70k by Jun 2024?
+0.30,0.20,0,2024-08-01,Will Bitcoin exceed 75k by Aug 2024?
+0.65,0.72,1,2024-11-01,Will Bitcoin exceed 70k by Nov 2024?
+0.80,0.88,1,2024-12-01,Will Bitcoin exceed 90k by Dec 2024?
